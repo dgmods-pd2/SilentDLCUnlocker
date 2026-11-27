@@ -1,5 +1,5 @@
 {
-  "name": "Silent DLC Unlocker",
+  "name": "Silent DLC Unlocker [DG Fork]",
   "description": "Local DLC unlock with progression preserved. Online: Safe (block) / Normal (confirm) / Risky (allow). Offline equip is unrestricted. Crime.Net tools.",
   "author": "wiktorekdev",
   "contact": "https://github.com/dgmods-pd2/SilentDLCUnlocker",
